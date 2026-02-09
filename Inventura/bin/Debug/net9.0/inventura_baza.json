@@ -1,0 +1,37 @@
+{
+  "Uporabniki": [
+    {
+      "$type": "zaposleni",
+      "JeStudent": false,
+      "Mail": "Matija.Grah@inventura.com",
+      "Ime": "Matija",
+      "Priimek": "Grah"
+    },
+    {
+      "$type": "zaposleni",
+      "JeStudent": false,
+      "Mail": "Liza.Ribi\u010D@inventura.com",
+      "Ime": "Liza",
+      "Priimek": "Ribi\u010D"
+    }
+  ],
+  "Oprema": [
+    {
+      "$type": "prenosnik",
+      "VelikostZaslona": 16,
+      "RamGB": 8,
+      "PomnilnikGB": 256,
+      "InventarnaStevilka": "20051782",
+      "Proizvajalec": "HP",
+      "Lastnik": {
+        "$type": "zaposleni",
+        "JeStudent": false,
+        "Mail": "Liza.Ribi\u010D@inventura.com",
+        "Ime": "Liza",
+        "Priimek": "Ribi\u010D"
+      },
+      "Model": "Elitebook",
+      "JeDodeljeno": true
+    }
+  ]
+}
